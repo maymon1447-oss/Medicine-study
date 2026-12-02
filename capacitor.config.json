@@ -1,0 +1,7 @@
+{
+  "appId": "com.sanaa.medicine.admission",
+  "appName": "بوابة القبول",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": { "allowMixedContent": false }
+}

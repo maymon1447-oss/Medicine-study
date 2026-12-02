@@ -1,1 +1,8 @@
-# Medicine-study
+# بوابة القبول — كلية الطب جامعة صنعاء
+
+مشروع Android مبني باستخدام Capacitor 7. يحتوي على خطة 12 أسبوعاً وبنك الأسئلة الموجود في ملف HTML، ويستخدم الأيقونة المرفقة كأيقونة تشغيل للتطبيق.
+
+## البناء عبر GitHub Actions
+1. ارفع محتويات هذا المجلد إلى مستودع GitHub.
+2. افتح Actions ثم اختر **Build بوابة القبول APK** ثم Run workflow.
+3. بعد نجاح البناء، نزّل ملف APK من Artifacts باسم `sanaa-medicine-admission-apk`.
